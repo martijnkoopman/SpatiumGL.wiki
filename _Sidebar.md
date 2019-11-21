@@ -2,13 +2,19 @@
   * Building SpatiumGL
   * Create first app
 * Point cloud
-  * Read from file (las)
+  * Read from LAS file
   * Visualize
-  * Filter
+  * Filter points
   * Spatial index (octree)
 * Mesh
-  * Read from file (obj)
+  * Read from OBJ file
   * Visualize
+* Image
+  * Image vs Pixmap
+  * Read from file
+  * Apply filter
+    * Grayscale
+    * Gaussian
 * Development
-  * Documentation
+  * [Coding guidelines](pagina)
   * Add module
