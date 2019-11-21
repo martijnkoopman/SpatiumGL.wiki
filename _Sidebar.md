@@ -16,5 +16,5 @@
     * Grayscale
     * Gaussian
 * Development
-  * [Coding guidelines](pagina)
+  * [Coding guidelines](Coding-guidelines)
   * Add module
