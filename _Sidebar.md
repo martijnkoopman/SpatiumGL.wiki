@@ -18,3 +18,6 @@
 * Development
   * [Coding guidelines](Coding-guidelines)
   * Add module
+  * Modules
+    * [IO LAS](IO-LAS)
+
