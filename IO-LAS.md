@@ -1,0 +1,1 @@
+This module provides classes and functions for reading and writing LAS and LAZ files. It makes use of LASlib to do so. Please refer to the [ASPRS LAS file specification](http://www.asprs.org/wp-content/uploads/2019/03/LAS_1_4_r14.pdf) for more information about this file format. 
