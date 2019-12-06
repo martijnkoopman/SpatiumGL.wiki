@@ -3,7 +3,7 @@ This module provides classes and functions for reading and writing ASPRS LAS (*.
 # Things you should know about ASPRS LAS
 * There are multiple version (1.0 - 1.4). Each version adds new point formats. Backward compatibility is maintained.
 * There are, within a single ASPRS LAS version, multiple point formats. Each point format defines possible point attributes. For example, the following point formats have RGB color: 2, 3, 5, 7, 8, 10.
-* Each file consist of 4 parts:
+* A file consist of 4 parts:
   * Public Header (Point count, offset, meta data, etc.)
   * Zero or more Variable Length Records (VLRs)
   * Point Record Data (coordinates, colors, classification, etc.)
