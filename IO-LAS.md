@@ -9,6 +9,20 @@ This module provides classes and functions for reading and writing ASPRS LAS (*.
   * Point Record Data (coordinates, colors, classification, etc.)
   * Zero or more Extended Variable Length Records (EVLRs)
 
+| Point Data Format | GPS Time | RGB (color) | Wave Packet | NIR | Since version |
+| :--: | :-: | :-: | :-: | :-: | :--: |
+| 0  |   |   |   |   | 1.0 |
+| 1  | X |   |   |   | 1.0 |
+| 2  |   | X |   |   | 1.2 |
+| 3  | X | X |   |   | 1.2 |
+| 4  | X |   | X |   | 1.3 |
+| 5  | X | X | X |   | 1.3 |
+| 6  | X |   |   |   | 1.4 |
+| 7  | X | X |   |   | 1.4 |
+| 8  | X | X |   | X | 1.4 |
+| 9  | X |   | X |   | 1.4 |
+| 10 | X | X | X |   | 1.4 |
+
 # Things you should know about LASlib
 * There is not a lot of documentation available. The best way to learn LASlib is by looking at the [examples](https://github.com/LAStools/LAStools/tree/master/LASlib/example) and debugging them.
 * Files can be read with classes `LASReadOpener` with `LASReader`.
