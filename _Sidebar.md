@@ -21,4 +21,5 @@
   * Add module
   * Modules
     * [IO LAS](IO-LAS)
+    * [IDX](IDX)
 
