@@ -2,6 +2,9 @@
 * Getting started
   * Building SpatiumGL
   * Create first app
+* Apps
+  * [lasinfo](lasinfo)
+  * [lasviewer](lasviewer)
 * Point cloud
   * Read from LAS file
   * Visualize
