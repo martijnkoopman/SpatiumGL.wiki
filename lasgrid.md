@@ -1,6 +1,7 @@
+# Filter LAS/LAZ point cloud with voxel grid filter 
 Filter a point cloud by overlaying a 3D voxel grid with a fixed cell size (spacing). For each grid cell a single point is retained. This is the point with the closest distance to the center of the grid cell.
 
-# Usage
+## Usage
 ```
 lasgrid --help
 ```
@@ -18,7 +19,7 @@ Options:
   -s,--spacing FLOAT REQUIRED Spacing, grid cell size
 ```
 
-# Example
+## Example
 ```
 lasgrid -i C_31CN1.LAZ" -o C_31CN1_1m1.LAZ -s 1.0
 ```
