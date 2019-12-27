@@ -4,6 +4,7 @@
   * Create first app
 * Apps
   * [lasinfo](lasinfo)
+  * [lasgrid](lasgrid)
   * [lasviewer](lasviewer)
 * Point cloud
   * Read from LAS file
