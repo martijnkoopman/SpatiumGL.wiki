@@ -21,5 +21,5 @@ Options:
 
 ## Example
 ```
-lasgrid -i C_31CN1.LAZ" -o C_31CN1_1m1.LAZ -s 1.0
+lasgrid -i C_31CN1.LAZ -o C_31CN1_1m1.LAZ -s 1.0
 ```
