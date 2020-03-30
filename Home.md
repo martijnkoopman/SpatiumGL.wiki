@@ -13,3 +13,15 @@ Any object that has a position in 3D space is a **SceneObject**. Any object that
 | ------- | ------ | ------ | ------------ | -------- |
 | PointCloud | LasReader | LasWriter | PointCloudObject | PointCloudRenderer |
 | Mesh | ObjReader | - | MeshObject | MeshRenderer |
+
+## Example
+TODO: Insert code
+```
+1. Create GlfwRenderWindow
+2. Read OBJ-file as Mesh
+3. Create MeshObject
+4. Create MeshRenderer
+5. Set RenderWindowInteractor
+6. Show RenderWindow
+```
+
