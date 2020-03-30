@@ -1,4 +1,4 @@
-* [Home](/)
+* [Home](.)
 * Getting started
   * Building SpatiumGL
   * Create first app
