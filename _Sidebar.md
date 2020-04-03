@@ -24,6 +24,9 @@
   * [Coding guidelines](Coding-guidelines)
   * Add module
   * Modules
+    * Core
+    * GFX3D
+    * GFX3D OpenGL
     * [IO LAS](IO-LAS)
     * [IDX](IDX)
   * [Third party](Third-party)
